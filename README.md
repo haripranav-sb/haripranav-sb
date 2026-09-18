@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Hari 👋
 
-<!--
-**haripranav-sb/haripranav-sb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an undergraduate student at the **University of South Carolina** interested in computational research, scientific programming, and using data-driven methods to study complex physical systems.
 
-Here are some ideas to get you started:
+- 🔬 I’m currently working on **brain deformation modeling** using tagged MRI, **TASC-DMD**, and dynamic mode decomposition.
+- 🌍 I serve as an **International Project Lead** with Engineers Without Borders, supporting community-focused engineering work in Guatemala.
+- 🌱 I’m building my skills across scientific computing, numerical methods, and software development.
+- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/haripranavsb/).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+- [**Brain Deformation Modeling with TASC-DMD**](https://github.com/haripranav-sb/brain-tasc-dmd)  
+  A MATLAB research pipeline for extracting low-dimensional spatiotemporal dynamics from 4-D brain-strain fields. The project uses time-augmented, space-contracted dynamic mode decomposition and prepares modal trajectories for sparse system identification.
+
+## Technologies
+
+```
+MATLAB • Python • C++ • Java • RISC-V Assembly • Git/GitHub
+```
+
+I’m always interested in learning from others and collaborating on meaningful technical projects.
