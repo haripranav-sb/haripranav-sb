@@ -2,7 +2,7 @@
 
 I’m an undergraduate student at the **University of South Carolina** interested in computational research, scientific programming, and using data-driven methods to study complex physical systems.
 
-- 🔬 I’m currently working on **brain deformation modeling** using tagged MRI, **TASC-DMD**, and dynamic mode decomposition.
+- 🔬 I’m currently working on **brain deformation modeling** using tagged MRI and **graph-based reconstruction techniques**.
 - 🌍 I serve as an **International Project Lead** with Engineers Without Borders, supporting community-focused engineering work in Guatemala.
 - 🌱 I’m building my skills across scientific computing, numerical methods, and software development.
 - 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/haripranavsb/).
