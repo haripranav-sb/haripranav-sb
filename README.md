@@ -17,5 +17,3 @@ I’m an undergraduate student at the **University of South Carolina** intereste
 ```
 MATLAB • Python • C++ • Java • RISC-V Assembly • Git/GitHub
 ```
-
-I’m always interested in learning from others and collaborating on meaningful technical projects.
